@@ -43,11 +43,12 @@ Luokasta muodostetuilla oliolla on seuraavat metodit
 Metodit:
 
 * `addToTable(self, table: str, data: dict) -> None` :  Lisää tauluun _table_ tiedot sanakirjasta _dict_
-* `readAllColumnsFromTable(self, table: str) -> list  None` : Lukee taulun _table_ kaikkien sarakkeiden tiedot
-* `readColumsFromTable(self, table: str, columns: list) -> list` : Lukee taulusta _table_ listana _columns_ annettujen sarakkeiden tiedot
+* `deleteRowsFromTable(self, table, criteriaColumn, criteriaValue) -> None` : Poistaa taulusta _table_ rivit, joissa sarakkeen _criteriaColumn_ arvo on_criteriaValue_
 * `filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` : Lukee taulusta _table_ ehdot _criteria_ täyttävät rivit _columns_
 * `getPgTimestamp(self) -> str` : Hakee tietokantapalvelimelta aikaleiman ja muuntaa sen Python-muotoon
 * `modifyTableData(self, table: str, column: str, newValue, criteriaColumn: str, criteriaValue) -> None` : Muokataan taulun _table_ sarakkeen _column_ arvoksi _newValue_, kun ehtosarakkeen _criteriaColumn_ arvona on _criteriaValue_
+* `readAllColumnsFromTable(self, table: str) -> list  None` : Lukee taulun _table_ kaikkien sarakkeiden tiedot
+* `readColumsFromTable(self, table: str, columns: list) -> list` : Lukee taulusta _table_ listana _columns_ annettujen sarakkeiden tiedot
 * `updateBinaryField(self, table: str, column: str, criteriaColumn: str, criteriaValue, data) -> None` : Päivitetään taulun _table_ binäärisaraketta _clolumn_, kun ehtosarakkeen _criteriaColumn_ arvona oon _criteriaValue_, binääritieto on _data_ -argumenttina.
-* `deleteRowsFromTable(self, table, criteriaColumn, criteriaValue) -> None` : Poistaa taulusta _table_ rivit, joissa sarakkeen _criteriaColumn_ arvo on_criteriaValue_
+
 
