@@ -37,3 +37,16 @@ Palvelimen nimenä `server` voi käyttää palvelimen nimeä tai IP-osoitetta.
 `self.connectionString` | Edellisistä tiedoista muodostetty yhteysmerkkijono
 
 ### Metodit
+
+Luokasta muodostetuilla oliolla on seuraavat metodit
+
+Metodit:
+
+* `addToTable(self, table: str, data: dict) -> None`:  Lisää tauluun _table_ tiedot sanakirjasta _dict_
+* `readAllColumnsFromTable(self, table: str) -> list  None`: Lukee taulun _table_ kaikkien sarakkeiden tiedot
+* `readColumsFromTable(self, table: str, columns: list) -> list`: Lukee taulusta _table_ listana _columns_ annettujen sarakkeiden tiedot
+* `filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None`: Lukee taulusta _table_ ehdot _criteria_ täyttävät rivit _columns_
+* `getPgTimestamp(self) -> str`: 
+* `modifyTableData(self, table: str, column: str, newValue, criteriaColumn: str, criteriaValue)`: 
+* `updateBinaryField(self, table: str, column: str, criteriaColumn: str, criteriaValue, data)`: 
+* `deleteRowsFromTable(self, table, criteriaColumn, criteriaValue)`: 
