@@ -61,3 +61,16 @@ Metodit:
 
 ### AddToTable
 `addToTable(self, table: str, data: dict) -> None`-metodilla lisätään sanakirjan tiedot taulun tietueeksi. Sanakirjan avaiment ovat samat kuin taulun sarakkeiden nimet. Seuraavassa esimerkissä lisätään tauluun `asiakas` sarakkeiden `etunimi` ja `sukunimi`.
+
+Esimerkki:
+
+```python
+settingsDictionary = {'server': 'localhost',
+                      'port': '5432',
+                      'database': 'testaus',
+                      'userName': 'postgres',
+                      'password': 'Q2werty7'}
+
+dbConnection = dbOperations.DbConnection(settingsDictionary)
+dbConnection.addToTable('asiakas', {'etunimi': 'Erkki', 'sukunimi': 'Esimerkki'})
+```
