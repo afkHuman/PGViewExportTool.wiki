@@ -78,6 +78,7 @@ dbConnection.addToTable('asiakas', {'etunimi': 'Erkki', 'sukunimi': 'Esimerkki'}
 `filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` -metodi palauttaa annetun ehdon täyttävän tulosjoukon, jonka sarakkeet on määritelty metodin argumentteina. `filter`-argumentti määritellään FString-komennolla, jotta merkkijonoihin saadaan SQL:n vaatimat puolilainausmerkit `'`
 
 Esimerkki:
+
 ```python
 settingsDictionary = {'server': 'localhost',
                       'port': '5432',
@@ -95,6 +96,7 @@ print(results)
 `modifyTableData(self, table: str, column: str, newValue, criteriaColumn: str, criteriaValue)`-metodin avulla voidaan päivittää taulun _table_ ehdot täyttävien tietueiden sarakkeen _column_ uudeksi arvoksi _newValue_. Ehto määritellään sarakkeen _criteriaColumn_ arvon _criteriaValue_ perusteella. `criteriaValue` ja `newValue` argumentit määritellään FString-muodossa, jotta merkkijonoihin saadaan tarvittaessa SQL:n edellyttämät puolilainausmerkit `'`.
 
 Esimerkki:
+
 ```python
 settingsDictionary = {'server': 'localhost',
                       'port': '5432',
