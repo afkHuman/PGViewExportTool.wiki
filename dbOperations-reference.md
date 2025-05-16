@@ -75,7 +75,7 @@ dbConnection = dbOperations.DbConnection(settingsDictionary)
 dbConnection.addToTable('asiakas', {'etunimi': 'Erkki', 'sukunimi': 'Esimerkki'})
 ```
 ### filterColumsFromTable
-`filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None`-metodi palauttaa annetun ehdon täyttävän tulosjoukon, jonka sarakkeet on määritelty metodin argumentteina.
+`filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` -metodi palauttaa annetun ehdon täyttävän tulosjoukon, jonka sarakkeet on määritelty metodin argumentteina.
 
 ### readAllColumnsFromTable
 Metodi paluttaa listan (list), jonka jäseninä on monikoita (tuple)
