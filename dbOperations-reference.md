@@ -46,7 +46,7 @@ Metodit:
 
 * `deleteRowsFromTable(self, table, criteriaColumn, criteriaValue) -> None` : Poistaa taulusta _table_ rivit, joissa sarakkeen _criteriaColumn_ arvo on_criteriaValue_
 
-* `filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` : Lukee taulusta _table_ ehdot _criteria_ täyttävät rivit _columns_
+* `filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` : Lukee taulusta _table_ suodatusehdot _filter_ täyttävät rivit ja näyttää määritellyt sarakkeet _columns_
 
 * `getPgTimestamp(self) -> str` : Hakee tietokantapalvelimelta aikaleiman ja muuntaa sen Python-muotoon
 
@@ -74,6 +74,8 @@ settingsDictionary = {'server': 'localhost',
 dbConnection = dbOperations.DbConnection(settingsDictionary)
 dbConnection.addToTable('asiakas', {'etunimi': 'Erkki', 'sukunimi': 'Esimerkki'})
 ```
+### filterColumsFromTable
+`filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None`-metodi palauttaa annetun ehdon täyttävän tulosjoukon, jonka sarakkeet on määritelty metodin argumentteina.
 
 ### readAllColumnsFromTable
 Metodi paluttaa listan (list), jonka jäseninä on monikoita (tuple)
