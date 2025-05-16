@@ -75,7 +75,7 @@ dbConnection = dbOperations.DbConnection(settingsDictionary)
 dbConnection.addToTable('asiakas', {'etunimi': 'Erkki', 'sukunimi': 'Esimerkki'})
 ```
 ### filterColumsFromTable
-`filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` -metodi palauttaa annetun ehdon täyttävän tulosjoukon, jonka sarakkeet on määritelty metodin argumentteina.
+`filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` -metodi palauttaa annetun ehdon täyttävän tulosjoukon, jonka sarakkeet on määritelty metodin argumentteina. `filter`-argumentti määritellään FString-komennolla, jotta merkkijonoihin saadaan SQL:n vaatimat puolilainausmerkit `'`
 
 Esimerkki:
 ```python
@@ -92,7 +92,7 @@ print(results)
 ```
 
 ### modifyTableData
-`modifyTableData(self, table: str, column: str, newValue, criteriaColumn: str, criteriaValue)`-metodin avulla voidaan päivittää taulun _table_ ehdot täyttävien tietueiden sarakkeen _column_ uudeksi arvoksi _newValue_. Ehto määritellään sarakkeen _criteriaColumn_ arvon _criteriaValue_ perusteella.
+`modifyTableData(self, table: str, column: str, newValue, criteriaColumn: str, criteriaValue)`-metodin avulla voidaan päivittää taulun _table_ ehdot täyttävien tietueiden sarakkeen _column_ uudeksi arvoksi _newValue_. Ehto määritellään sarakkeen _criteriaColumn_ arvon _criteriaValue_ perusteella. `criteriaValue` ja `newValue` argumentit määritellään FString-muodossa, jotta merkkijonoihin saadaan tarvittaessa SQL:n edellyttämät puolilainausmerkit `'`.
 
 Esimerkki:
 ```python
