@@ -77,6 +77,20 @@ dbConnection.addToTable('asiakas', {'etunimi': 'Erkki', 'sukunimi': 'Esimerkki'}
 ### filterColumsFromTable
 `filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` -metodi palauttaa annetun ehdon täyttävän tulosjoukon, jonka sarakkeet on määritelty metodin argumentteina.
 
+Esimerkki:
+```python
+settingsDictionary = {'server': 'localhost',
+                      'port': '5432',
+                      'database': 'testaus',
+                      'userName': 'postgres',
+                      'password': 'Q2werty7'}
+
+dbConnection3 = dbOperations.DbConnection(settingsDictionary)
+filterText = f"etunimi = 'Jakke'"
+results = dbConnection3.filterColumsFromTable('asiakas', ['etunimi', 'sukunimi'], filterText)
+print(results)
+```
+
 ### readAllColumnsFromTable
 Metodi paluttaa listan (list), jonka jäseninä on monikoita (tuple)
 
