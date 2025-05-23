@@ -69,16 +69,16 @@ def createCSVdata(self, separator=';', textIdentifier='"'):
         headerRow = headerRow[:-1] # Poistetaan viimeisen sarakkeen jälkeen tuleva erotinmerkki
         headerRow = headerRow + '\\n' # Lisätään rivinvaihto
 
+        # Luodaan datarivit
         dataRows = ''
         dataRow = ''
         for row in self.resultSet:
-            print('Rivi', row)
             for columnValue in row:
                 print('Sarake', columnValue)
                 columnValue = str(columnValue)
                 dataRow = dataRow + columnValue + separator
-            dataRow = dataRow [:-1]
-            dataRows = dataRows + dataRow + '\\n'
+            dataRow = dataRow [:-1] # Poistetaan viimeinen erotinmerkki
+            dataRows = dataRows + dataRow + '\\n' # Lisätään rivinvaihtomerkki
         
         print('Otsikot:', headerRow)
         print('Data', dataRows)
