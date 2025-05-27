@@ -48,6 +48,8 @@ Metodit:
 
 * `filterColumsFromTable(self, table: str, columns: list, filter:str) -> list | None` : Lukee taulusta _table_ suodatusehdot _filter_ täyttävät rivit ja näyttää määritellyt sarakkeet _columns_
 
+* `getColumnNames(self, table: str) -> list` : Hakee taulun tai näkymän sarakkeiden nimet
+
 * `getPgTimestamp(self) -> str` : Hakee tietokantapalvelimelta aikaleiman ja muuntaa sen Python-muotoon
 
 * `modifyTableData(self, table: str, column: str, newValue, criteriaColumn: str, criteriaValue) -> None` : Muokataan taulun _table_ sarakkeen _column_ arvoksi _newValue_, kun ehtosarakkeen _criteriaColumn_ arvona on _criteriaValue_
